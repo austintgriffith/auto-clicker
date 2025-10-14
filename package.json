@@ -1,0 +1,13 @@
+{
+  "name": "clicker",
+  "version": "1.0.0",
+  "description": "Auto-clicker bot for Fomo3D-style game",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "viem": "^2.21.54",
+    "dotenv": "^16.4.5"
+  }
+}
